@@ -4,7 +4,8 @@ import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 export const FastRecommendationApi = createApi({
   reducerPath: "fastRecommendationApi",
   baseQuery: fetchBaseQuery({
-    baseUrl: "https://location-recommendation.onrender.com",
+    // baseUrl: "https://location-recommendation.onrender.com",
+    baseUrl:process.env.baseUrl
   }),
   endpoints: (builder) => ({
     recommendLocation: builder.mutation({
